@@ -47,7 +47,7 @@
         "happy-dom": "^20.0.0",
         "identity-obj-proxy": "^3.0.0",
         "jest": "^30.0.5",
-        "jest-environment-jsdom": "^30.0.5",
+        "jest-environment-jsdom": "^30.4.1",
         "knip": "^5.86.0",
         "laravel-vite-plugin": "^2.0.0",
         "postcss": "^8.4.31",
